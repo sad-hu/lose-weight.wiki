@@ -8,8 +8,19 @@
 choose(
   'key1', 
   ['key2', 'replaceKey2'], 
-  ['key3', function(value3) {/* procedure for value 3; return newValue */}],
-  ['key4', function(value4) {/* procedure for value 4; return newValue */}, 'replaceKey4']
+  [
+    'key3', 
+    function(value3) {
+      /* procedure for value 3; return newValue */
+    }
+  ],
+  [
+    'key4', 
+    function(value4) {
+      /* procedure for value 4; return newValue */
+    }, 
+    'replaceKey4'
+  ]
 )
 ```
 
