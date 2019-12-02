@@ -1,6 +1,6 @@
 欢迎来到 lose-weight 的 wiki!
 
-## v2
+## Version 2 API 草案
 
 函数 choose 调用形式
 
