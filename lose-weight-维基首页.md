@@ -24,7 +24,7 @@ choose(
 )
 ```
 
-方法 from 调用形式
+函数 from 调用形式
 
 ``` javascript
 from([
