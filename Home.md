@@ -5,18 +5,33 @@
 函数 choose 调用形式
 
 ``` javascript
-choose('key1', ['key2', 'replaceKey2'], ['key3', function handleKey3() {}, 'replaceKey3'])
+choose(
+  'key1', 
+  ['key2', 'replaceKey2'], 
+  ['key3', function(value3) {/* procedure for value 3; return newValue */}],
+  ['key4', function(value4) {/* procedure for value 4; return newValue */}, 'replaceKey4']
+)
 ```
 
 方法 from 调用形式
 
 ``` javascript
-from([{a: 'a', b: 'b', c: 'c'}, {a: 'aa', b: 'bb', d: 'dd'}])
-from({a: 'a', b: 'b', c: function() {}})
+from([
+  {a: 'a', b: 'b', c: 'c'}, 
+  {a: 'aa', b: 'bb', d: 'd'}
+])
+
+from({
+  a: 'a', 
+  b: 'b', 
+  c: function(parameters) {
+    /* procedure */
+  }
+})
 ```
 
-辅助函数 handlerHelp 调用形式
+辅助函数 assist 调用形式
 
 ``` javascript
-handlerHelp(function handleKey(fieldOptions, toolsLikeMoment, fieldValue) {}, fieldOptions, toolsLikeMoment)
+// 待定
 ```
