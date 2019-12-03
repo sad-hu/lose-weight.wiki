@@ -2,24 +2,46 @@
 
 ## Version 2 API 草案
 
+### 词汇表
+
+- 字段名 -> key, key1, key2, ...
+- 新字段名（用于替换旧有字段名） -> nweKey, newKey1, newKey2, ...
+- 字段值 -> value, value1, value2, ...
+- 新的字段值 -> newValue, newValue1, newValue2, ...
+- 字段处理函数 -> handle
+- 函数内部过程 -> procedure
+- 返回 -> return
+- 参数 -> parameters
+- this 参数 -> thisArg
+- 字段选项 -> option, option1, option2, ...
+- 外部工具 -> tool, tool1, tool2, ...
+
+
+
 函数 choose 调用形式
 
 ``` javascript
 choose(
   'key1', 
-  ['key2', 'replaceKey2'], 
+  ['key2', 'newKey2'], 
   [
     'key3', 
     function(value3) {
-      /* procedure for value 3; return newValue */
+      /* 
+        procedure; 
+        return newValue3
+       */
     }
   ],
   [
     'key4', 
     function(value4) {
-      /* procedure for value 4; return newValue */
+      /* 
+        procedure; 
+        return newValue4
+       */
     }, 
-    'replaceKey4'
+    'newKey4'
   ]
 )
 ```
@@ -28,14 +50,14 @@ choose(
 
 ``` javascript
 from([
-  {a: 'a', b: 'b', c: 'c'}, 
-  {a: 'aa', b: 'bb', d: 'd'}
+  {key: 'value', key2: 'value2', key3: 'value3'}, 
+  {key: 'value4', key2: 'value5', key4: 'value6'}
 ])
 
 from({
-  a: 'a', 
-  b: 'b', 
-  c: function(parameters) {
+  key: 'value', 
+  key2: 'value2', 
+  key3: function(parameters) {
     /* procedure */
   }
 })
@@ -44,5 +66,5 @@ from({
 辅助函数 assist 调用形式
 
 ``` javascript
-// 待定
+assist(handle, thisArg, option, tool, tool_2)
 ```
