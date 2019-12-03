@@ -66,5 +66,5 @@ from({
 辅助函数 assist 调用形式
 
 ``` javascript
-assist(handle, thisArg, option, tool, tool_2)
+assist(handle, thisArg, option, option2, tool, tool_2)
 ```
