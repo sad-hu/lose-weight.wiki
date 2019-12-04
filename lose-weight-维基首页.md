@@ -89,3 +89,6 @@ choose(...parameters)
 ### 警告情况：
 
 parameters 中某数组类型子项长度大于 3
+
+### 策略
+
