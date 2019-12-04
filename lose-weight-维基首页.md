@@ -68,3 +68,24 @@ from({
 ``` javascript
 assist(handle, thisArg, option, option2, tool, tool_2)
 ```
+
+
+## 异常与警告
+
+``` javascript
+choose(...parameters)
+```
+
+### 异常情况：
+
+- parameters 长度为 0
+- parameters 中某项类型错误，某项的长度为 0
+    - parameters 中某数组类型子项
+      - 子项中的第 1 项类型错误或长度为 0
+      - 子项中的第 2 项类型错误或长度为 0
+      - 子项中的第 3 项类型错误或长度为 0
+
+
+### 警告情况：
+
+parameters 中某数组类型子项长度大于 3
