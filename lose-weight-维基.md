@@ -76,7 +76,7 @@ assist(handle, thisArg, option, option2, tool, tool_2)
 ``` javascript
 // 声明
 function choose(...parameters) {/* procedure */}
-fuction from(source) {/* procedure */}
+function from(source) {/* procedure */}
 
 // 链式调用
 choose(
