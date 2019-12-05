@@ -15,7 +15,8 @@
 - this 参数 -> thisArg
 - 字段选项 -> option, option1, option2, ...
 - 外部工具 -> tool, tool1, tool2, ...
-
+- 接口返回数据或本地数据或本地对象（可枚举） -> source
+- 接收 source 函数 -> from
 
 
 函数 choose 调用形式
@@ -75,12 +76,20 @@ assist(handle, thisArg, option, option2, tool, tool_2)
 ``` javascript
 // 声明
 function choose(...parameters) {/* procedure */}
+fuction from(source) {/* procedure */}
 
-// 调用
-choose('key', ['key2', 'newKey2'], ['key3', handle], ['key4', handle, 'newKey4'])
+// 链式调用
+choose(
+  'key', 
+  ['key2', 'newKey2'], 
+  ['key3', handle], 
+  ['key4', handle, 'newKey4']
+).from(source)
 ```
 
 ### 异常情况：
+
+#### parameters
 
 - parameters 长度为 0
   - parameters 中子项类型错误或长度为 0
@@ -91,4 +100,8 @@ choose('key', ['key2', 'newKey2'], ['key3', handle], ['key4', handle, 'newKey4']
       - 子项中第三项不能存在
     - 如果子项中第二项类型是 Function
       - 子项中第三项类型错误或长度为 0
+
+#### source
+
+- source 类型错误或长度为 0
 
