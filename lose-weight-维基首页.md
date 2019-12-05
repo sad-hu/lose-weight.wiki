@@ -1,6 +1,6 @@
 欢迎来到 lose-weight 的 wiki!
 
-## Version 2 API 草案
+## Version 2 草案
 
 ### 词汇表
 
