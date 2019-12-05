@@ -73,17 +73,22 @@ assist(handle, thisArg, option, option2, tool, tool_2)
 ## 异常与警告
 
 ``` javascript
-choose(...parameters)
+// 声明
+function choose(...parameters) {/* procedure */}
+
+// 调用
+choose('key', ['key2', 'newKey2'], ['key3', handle], ['key4', handle, 'newKey4'])
 ```
 
 ### 异常情况：
 
 - parameters 长度为 0
-- parameters 中某项类型错误，某项的长度为 0
-    - parameters 中某数组类型子项
-      - 子项中的第 1 项类型错误或长度为 0
-      - 子项中的第 2 项类型错误或长度为 0
-      - 子项中的第 3 项类型错误或长度为 0
+  - parameters 中子项类型错误
+  - 字符串或数组子项长度为 0
+  - 数组子项的长度小于 2 或大于 3
+    - 子项中第一项类型错误或长度为 0
+    - 子项中第二项类型错误
+    - 子项中第三项类型错误或长度为 0
 
 
 ### 警告情况：
