@@ -90,10 +90,3 @@ choose('key', ['key2', 'newKey2'], ['key3', handle], ['key4', handle, 'newKey4']
     - 子项中第二项类型错误
     - 子项中第三项类型错误或长度为 0
 
-
-### 警告情况：
-
-parameters 中某数组类型子项长度大于 3
-
-### 策略
-
