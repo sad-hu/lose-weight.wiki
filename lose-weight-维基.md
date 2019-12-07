@@ -74,10 +74,6 @@ assist(handle, thisArg, option, option2, tool, tool_2)
 ## 异常与警告
 
 ``` javascript
-// 声明
-function choose(...parameters) {/* procedure */}
-function from(source) {/* procedure */}
-
 // 链式调用
 choose(
   'key', 
