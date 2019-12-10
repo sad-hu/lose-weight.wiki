@@ -15,7 +15,7 @@
 - this 参数 -> thisArg
 - 字段选项 -> option, option1, option2, ...
 - 外部工具 -> tool, tool1, tool2, ...
-- 接口返回数据或本地数据或本地对象（可枚举） -> source
+- 待处理数据 -> source
 - 接收 source 函数 -> from
 
 
